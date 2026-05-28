@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">灵感记录器</string>
+    <string name="app_description">随时随地记录你的灵感瞬间</string>
+
+    <!-- 主页 -->
+    <string name="home_title">灵感记录</string>
+    <string name="search_hint">搜索灵感...</string>
+    <string name="no_inspiration">还没有灵感记录</string>
+    <string name="no_inspiration_hint">点击下方 + 按钮开始记录你的灵感吧</string>
+    <string name="export">导出</string>
+    <string name="review">回顾</string>
+    <string name="stats">统计</string>
+    <string name="filter">筛选</string>
+
+    <!-- 新增 -->
+    <string name="add_title">新增灵感</string>
+    <string name="save">保存</string>
+    <string name="title_required">请输入灵感标题</string>
+    <string name="title_label">灵感标题</string>
+    <string name="title_hint">给你的灵感起个名字...</string>
+    <string name="content_label">详细内容</string>
+    <string name="content_hint">展开说说你的想法...</string>
+    <string name="type_text">文字</string>
+    <string name="type_audio">录音</string>
+    <string name="type_photo">拍照</string>
+    <string name="tag_label">标签</string>
+    <string name="tag_hint">输入标签名称</string>
+    <string name="tag_add">添加</string>
+    <string name="mood_label">心情</string>
+    <string name="saved_success">灵感已保存！</string>
+
+    <!-- 录音 -->
+    <string name="start_record">开始录音</string>
+    <string name="stop_record">停止录制</string>
+    <string name="recording">正在录制...</string>
+    <string name="record_complete">录制完成</string>
+    <string name="record_again">重新录制</string>
+    <string name="record_hint">点击下方按钮开始录音</string>
+
+    <!-- 拍照 -->
+    <string name="take_photo">拍照</string>
+    <string name="take_another">再拍一张</string>
+    <string name="camera_permission_required">需要相机权限才能拍照</string>
+
+    <!-- 详情 -->
+    <string name="detail_title">灵感详情</string>
+    <string name="edit">编辑</string>
+    <string name="delete">删除</string>
+    <string name="share">分享</string>
+    <string name="delete_confirm">确认删除</string>
+    <string name="delete_warning">删除后无法恢复，确定要删除这条灵感吗？</string>
+    <string name="updated">已更新</string>
+    <string name="favorite">收藏</string>
+
+    <!-- 回顾 -->
+    <string name="review_title">灵感回顾</string>
+    <string name="no_inspiration_to_review">没有灵感可以回顾</string>
+    <string name="no_inspiration_to_review_hint">先记录一些灵感再回来看看吧</string>
+    <string name="next_one">换一条</string>
+
+    <!-- 统计 -->
+    <string name="stats_title">灵感统计</string>
+    <string name="total_count">灵感总数</string>
+    <string name="type_distribution">记录类型分布</string>
+    <string name="monthly_trend">月度趋势</string>
+
+    <!-- 导出 -->
+    <string name="export_title">导出灵感</string>
+    <string name="export_message">已生成 Markdown 格式的导出内容。你可以分享到其他应用保存。</string>
+    <string name="cancel">取消</string>
+</resources>
